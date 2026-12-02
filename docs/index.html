@@ -6,6 +6,20 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Professor OSINT | Enterprise Intelligence</title>
     <link rel="icon" type="image/png" href="favicon.png">
+    <meta name="description" content="Professor OSINT: an open-source OSINT and attack surface discovery framework. Install with one command and scan domains, people and workspaces.">
+    <meta name="theme-color" content="#050510">
+    <link rel="canonical" href="https://posint.rokibulroni.com/">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Professor OSINT">
+    <meta property="og:description" content="Open-source OSINT and attack surface discovery framework.">
+    <meta property="og:url" content="https://posint.rokibulroni.com/">
+    <meta property="og:image" content="https://posint.rokibulroni.com/posint.webp">
+    <meta name="twitter:card" content="summary_large_image">
+    <script>
+        if (localStorage.getItem('theme') === 'light' || (!localStorage.getItem('theme') && window.matchMedia('(prefers-color-scheme: light)').matches)) {
+            document.documentElement.classList.add('light-mode');
+        }
+    </script>
     <style>
         :root {
             --bg-color: #050510;
@@ -322,7 +336,7 @@
         </svg>
     </button>
 
-    <div class="container">
+    <main class="container">
         <header>
             <h1>Professor OSINT</h1>
             <p class="subtitle">The Ultimate Enterprise OSINT & Attack Surface Discovery Framework. Fast, Native, and
@@ -714,7 +728,7 @@
             <p><a href="https://posint.rokibulroni.com">posint.rokibulroni.com</a> | <a
                     href="https://github.com/rokibulroni/professor-osint">GitHub Repository</a></p>
         </footer>
-    </div>
+    </main>
 
     <script>
         function toggleTheme() {
@@ -726,10 +740,6 @@
             }
         }
 
-        // Load saved theme or system preference
-        if (localStorage.getItem('theme') === 'light' || (!localStorage.getItem('theme') && window.matchMedia('(prefers-color-scheme: light)').matches)) {
-            document.documentElement.classList.add('light-mode');
-        }
     </script>
 </body>
 
