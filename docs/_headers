@@ -3,7 +3,12 @@
   Referrer-Policy: strict-origin-when-cross-origin
   X-Frame-Options: DENY
   Permissions-Policy: camera=(), microphone=(), geolocation=()
-  Strict-Transport-Security: max-age=31536000
+  Strict-Transport-Security: max-age=31536000; includeSubDomains
+  Cross-Origin-Opener-Policy: same-origin
+  Content-Security-Policy: default-src 'self'; script-src 'self' https://static.cloudflareinsights.com; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self' https://cloudflareinsights.com; frame-ancestors 'none'; base-uri 'self'; form-action 'self'; object-src 'none'
+
+https://:project.pages.dev/*
+  X-Robots-Tag: noindex
 
 /
   Cache-Control: public, max-age=0, must-revalidate
@@ -11,12 +16,27 @@
 /index.html
   Cache-Control: public, max-age=0, must-revalidate
 
+/*.js
+  Cache-Control: public, max-age=3600
+
 /install
   Content-Type: text/plain; charset=utf-8
   Cache-Control: public, max-age=300
+
+/robots.txt
+  Cache-Control: public, max-age=3600
+
+/sitemap.xml
+  Cache-Control: public, max-age=3600
 
 /*.webp
   Cache-Control: public, max-age=604800, stale-while-revalidate=86400
 
 /*.png
+  Cache-Control: public, max-age=604800, stale-while-revalidate=86400
+
+/*.jpg
+  Cache-Control: public, max-age=604800, stale-while-revalidate=86400
+
+/favicon.ico
   Cache-Control: public, max-age=604800, stale-while-revalidate=86400
